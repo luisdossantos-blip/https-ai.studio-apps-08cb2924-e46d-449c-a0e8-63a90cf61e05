@@ -1,0 +1,6 @@
+{
+  "name": "GásFácil Angola - Entrega de Gás & Localizador de Bombas",
+  "description": "Aplicativo de entrega de botijas de gás doméstico com rastreamento GPS em tempo real, pagamento QR Code Multicaixa, localizador de bombas Sonangol e Pumangol, portal de parceiros e vídeo demonstrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
